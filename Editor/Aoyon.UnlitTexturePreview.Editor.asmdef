@@ -1,0 +1,20 @@
+{
+    "name": "Aoyon.UnlitTexturePreview.Editor",
+    "rootNamespace": "Aoyon.UnlitTexturePreview",
+    "references": [
+        "nadena.dev.ndmf"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "System.Collections.Immutable.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
