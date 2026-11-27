@@ -1,4 +1,4 @@
-Shader "Hidden/Aoyon/Unlit Texture Preview"
+Shader "Hidden/Aoyon/Main Texture Preview"
 {
     Properties
     {

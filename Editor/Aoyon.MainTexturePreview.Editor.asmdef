@@ -1,6 +1,6 @@
 {
-    "name": "Aoyon.UnlitTexturePreview.Editor",
-    "rootNamespace": "Aoyon.UnlitTexturePreview",
+    "name": "Aoyon.MainTexturePreview.Editor",
+    "rootNamespace": "Aoyon.MainTexturePreview",
     "references": [
         "nadena.dev.ndmf"
     ],

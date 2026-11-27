@@ -4,14 +4,14 @@ using nadena.dev.ndmf;
 using nadena.dev.ndmf.preview;
 using UnityEditor.ShortcutManagement;
 
-namespace Aoyon.UnlitTexturePreview;
+namespace Aoyon.MainTexturePreview;
 
-internal sealed class UnlitTexturePreviewFilter : IRenderFilter
+internal sealed class MainTexturePreviewFilter : IRenderFilter
 {
     private static readonly TogglablePreviewNode Preview = TogglablePreviewNode.Create(
-        () => "Show Main Textures Only", "aoyon.unlit-texture-preview", initialState: false);
+        () => "Show Main Textures Only", "aoyon.main-texture-preview", initialState: false);
 
-    [Shortcut("Unlit Texture Preview/Toggle", KeyCode.R, ShortcutModifiers.Shift)]
+    [Shortcut("Main Texture Preview/Toggle", KeyCode.R, ShortcutModifiers.Shift)]
     private static void TogglePreview()
     {
         Preview.IsEnabled.Value = !Preview.IsEnabled.Value;
@@ -56,7 +56,7 @@ internal sealed class UnlitTexturePreviewFilter : IRenderFilter
         return Task.FromResult<IRenderFilterNode>(new PreviewNode(replacements));
     }
 
-    private const string PreviewShaderName = "Hidden/Aoyon/Unlit Texture Preview";
+    private const string PreviewShaderName = "Hidden/Aoyon/Main Texture Preview";
     private static readonly int CullProperty = Shader.PropertyToID("_Cull");
     private Shader? _previewShader;
 

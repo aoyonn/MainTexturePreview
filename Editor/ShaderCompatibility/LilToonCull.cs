@@ -1,6 +1,6 @@
 using UnityEngine.Rendering;
 
-namespace Aoyon.UnlitTexturePreview;
+namespace Aoyon.MainTexturePreview;
 
 internal static class LilToonCull
 {
